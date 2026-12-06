@@ -6,7 +6,7 @@ export SHELL="${SHELL:-/bin/bash}"
 export PATH="$HOME/.local/bin:$HOME/.bun/bin:$HOME/go/bin:$PATH"
 INSTALL_DIR="${INSTALL_DIR:-$HOME/HermesYF}"
 export HERMESYF_REPO="$INSTALL_DIR" HERMES_HOME="${HERMES_HOME:-$HOME/.hermes}"
-REPO_URL="${HERMESYF_REPO_URL:-https://github.com/llyufenggotest/HermesYF.git}"
+REPO_URL="${HERMESYF_REPO_URL:-https://github.com/oh5uosnvh/Hermes.git}"
 case "$(uname -s)" in Linux) ;; *) printf 'This one-command installer supports Linux Debian/Ubuntu.\n' >&2; exit 1 ;; esac
 if [ "$(id -u)" -eq 0 ]; then SUDO=(); else command -v sudo >/dev/null || { printf 'sudo is required for system packages\n' >&2; exit 1; }; SUDO=(sudo); fi
 command -v apt-get >/dev/null || { printf 'apt-get is required (Debian/Ubuntu).\n' >&2; exit 1; }
